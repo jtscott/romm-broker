@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.16.1](https://github.com/romm-streaming/romm-broker/compare/v0.16.0...v0.16.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* **retroarch:** keep player core options across launches ([ff37c8a](https://github.com/romm-streaming/romm-broker/commit/ff37c8a55ac867addccf645e828298a18ef7e48a))
+* **retroarch:** keep player core options across launches ([447ddef](https://github.com/romm-streaming/romm-broker/commit/447ddef4d266dd27e7473baccb27616e5b8766d1))
+
 ## [0.16.0](https://github.com/romm-streaming/romm-broker/compare/v0.15.3...v0.16.0) (2026-12-02)
 
 
